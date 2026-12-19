@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "3e2998378ae347d6820272e62bca3ba52e557a4bc793325ee28f0cdc4c4c8b67",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796656541.4335926
+  },
+  "fahim": {
+    "password": "c628a253ea1e0d1388b9441fc89d92a10bd2cc2ef9e9f2ed682f768ab48ccaeb",
+    "is_admin": true,
+    "credits": 99999999999999999999,
+    "guilds": [],
+    "created": 1797677815.0185707
+  }
+}
